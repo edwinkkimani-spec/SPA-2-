@@ -15,3 +15,8 @@ class User:
 
         self.profile = profile
         profile.user = self
+
+        def display_info(self):
+            print(f"User ID: {self.user_id}")
+            print(f"Username: {self.username}")
+            print(f"Email: {self.email}")
