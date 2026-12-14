@@ -5,3 +5,10 @@ class User:
         self.email=email
         self.User=None
 
+    def add_profile(self,profile):
+
+        if self.profile is not None:
+            raise ValueError("User alrady has a profile.")
+        
+        if profile.user is not None:
+            raise ValueError("This profile belongs to another user")
