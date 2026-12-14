@@ -24,10 +24,10 @@ import MealCard from "../components/MealCard";
 import { useUser } from "../context/UserContext.jsx";
 
 function Dashboard() {
-
+   
     const { user } = useUser();
     const now=new Date()
-
+     
     const today=now.toLocaleDateString("en-ke",{
         weekday:"long",
         day:"numeric",
@@ -42,39 +42,35 @@ function Dashboard() {
     :hour<17
     ?"Good afternoon"
     :"Good evening"
-    const {favorites}=useFavorites()
+    const { favorites } = useFavorites();
 
     const [recipes] = useState([
 
   ]);
 
-
-  const [meals] = useState([
-    {
-      id: 1,
-      name: "Avocado Toast",
-      type: "Breakfast",
-      time: "8:00 AM",
-      image:
-        "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200",
-    },
-    {
-      id: 2,
-      name: "Grilled Chicken Salad",
-      type: "Lunch",
-      time: "1:00 PM",
-      image:
-        "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200",
-    },
-    {
-      id: 3,
-      name: "Vegetable Pasta",
-      type: "Dinner",
-      time: "7:00 PM",
-      image:
-        "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=200",
-    },
-  ]);
+    const [meals] = useState([
+  {
+    id: 1,
+    name: "Avocado Toast",
+    type: "Breakfast",
+    time: "8:00 AM",
+    image: "https://images.unsplash.com/photo-1525351484163-7529414344d8?w=200"
+  },
+  {
+    id: 2,
+    name: "Grilled Chicken Salad",
+    type: "Lunch",
+    time: "1:00 PM",
+    image: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=200",
+  },
+  {
+    id: 3,
+    name: "Vegetable Pasta",
+    type: "Dinner",
+    time: "7:00 PM",
+    image: "https://images.unsplash.com/photo-1473093295043-cdd812d0e601?w=200",
+  },
+]);
 
 
   return (
