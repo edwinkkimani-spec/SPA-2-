@@ -12,3 +12,6 @@ class User:
         
         if profile.user is not None:
             raise ValueError("This profile belongs to another user")
+
+        self.profile = profile
+        profile.user = self
