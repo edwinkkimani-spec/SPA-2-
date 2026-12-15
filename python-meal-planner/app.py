@@ -1,12 +1,11 @@
-from models.regular import Regular
-from models.premium import Premium
-
-regular = Regular(1, "Edwin", "edwin@example.com")
-Vip = Premium(2, "John", "john@example.com")
+from models.recipe import Recipe
 
 
-print(regular.username)
-print(regular.email)
+recipe2 = Recipe(1, "Edwin", "35")
 
-print(regular.level())
-print(Vip.level())
+
+print(recipe2.preparation_timeline)
+
+recipe2.preparation=20
+print(recipe2.preparation_timeline)
+
