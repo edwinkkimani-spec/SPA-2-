@@ -1,0 +1,11 @@
+{
+    "users": [
+        {
+            "user_id": 1,
+            "username": "Edwin",
+            "email": "edwin@example.com"
+        }
+    ],
+    "mealPlans": [],
+    "recipes": []
+}
