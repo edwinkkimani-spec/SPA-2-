@@ -30,3 +30,6 @@ recipes =[
 ]
 
 retoreRelationship(users, MealPlans, recipes, data["mealPlans"])
+saveAll(users,MealPlans,recipes)
+
+print("Data loaded, relationships restored and saved successfully!")
