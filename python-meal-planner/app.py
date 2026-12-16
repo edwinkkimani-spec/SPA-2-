@@ -1,5 +1,6 @@
 from services.json_manager import loadData, saveData
 from services.relationship_manager import retoreRelationship
+from cli.menu import display,user_Choice
 
 from models.user import User
 from models.mealPlans import MealPlan
@@ -48,3 +49,25 @@ for plan in MealPlans:
 saveAll(users,MealPlans,recipes)
 
 print("Data loaded, relationships restored and saved successfully!")
+while True:
+    display()
+    choice=user_Choice()
+    if choice == "1":
+
+      print("Create Account selected")
+    elif choice == "2":
+      print("View My Meal plans selcted")
+
+    elif choice == "3":
+      print("Create Meal plan selected")
+
+    elif choice == "4":
+      print("View Recipes Selected")
+
+    elif choice == "5":
+      print("Goodbye!")
+      break
+
+    else:
+     print("invalid choice kindly selected one from 1 to 5")
+     print("You selected choice",choice)
