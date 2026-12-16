@@ -16,6 +16,6 @@ class MealPlan:
     @classmethod
     def from_dict(cls,data):
                return cls(
-                   data["plan_id"],
+                  data["plan_id"],
                   data["name"]
                )

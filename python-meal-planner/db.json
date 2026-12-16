@@ -6,6 +6,35 @@
             "email": "edwin@example.com"
         }
     ],
-    "mealPlans": [],
-    "recipes": []
+    "mealPlans": [
+        {
+            "plan_id": 101,
+            "name": "Monday Plan",
+            "user_id": 1,
+            "recipe_ids": [
+                201,
+                202
+            ]
+        },
+        {
+            "plan_id": 102,
+            "name": "Tuesday Plan",
+            "user_id": 1,
+            "recipe_ids": [
+                202
+            ]
+        }
+    ],
+    "recipes": [
+        {
+            "recipe_id": 201,
+            "name": "Chicken Salad",
+            "preparation_timeline": 25
+        },
+        {
+            "recipe_id": 202,
+            "name": "Rice and Beans",
+            "preparation_timeline": 40
+        }
+    ]
 }

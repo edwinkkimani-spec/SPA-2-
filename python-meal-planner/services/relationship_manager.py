@@ -20,12 +20,12 @@ def retoreRelationship(users, mealPlans, recipes,mealPlan_data):
 
 
     for planData in mealPlan_data:
-        plan= mealPlans_id.get(planData.data["plan_id"])
+        plan= mealPlans_id.get(planData["plan_id"])
 
 
         if plan:
             for recipe_id in planData["recipe_ids"]:
                 recipe = recipes_id.get(recipe_id)
 
-            if recipe:
-               plan.recipes.append(recipe)
+                if recipe:
+                     plan.recipes.append(recipe)
