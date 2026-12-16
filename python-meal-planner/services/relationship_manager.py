@@ -12,4 +12,4 @@ def retoreRelationship(users, mealPlans, recipes):
     }
 
     for plan in mealPlans:
-        user= users_by_id.get(plan.user_id)
+        user= users_by_id.get(plan.user)

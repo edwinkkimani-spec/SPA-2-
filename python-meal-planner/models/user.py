@@ -20,6 +20,8 @@ class User:
                  "email":self.email
 
             }
+    def get_mealPlans(self):
+         return self.mealPlans
 
 
 
