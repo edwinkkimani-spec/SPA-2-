@@ -5,16 +5,13 @@ class User:
         self.email=email
         self.mealPlans=[]
 
-    def add_mealPlan(self,profile):
+    def add_mealPlans(self,mealPlans):
 
-        if self.profile is not None:
+        if mealPlans.user is not None:
             raise ValueError("User alrady has a profile.")
         
-        if profile.user is not None:
-            raise ValueError("This profile belongs to another user")
-
-        self.profile = profile
-        profile.user = self
+        self.mealPlans.append(mealPlans)
+        mealPlans.user=self
 
         def display_info(self):
             print(f"User ID: {self.user_id}")
