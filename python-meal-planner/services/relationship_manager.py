@@ -1,4 +1,4 @@
-def retoreRelationship(users, mealPlans, recipes):
+def retoreRelationship(users, mealPlans, recipes,mealPlan_data):
 
 
     users_by_id = {user.user_id: user for user in users}
@@ -11,5 +11,9 @@ def retoreRelationship(users, mealPlans, recipes):
     recipe.recipe_id : recipe for recipe in recipes
     }
 
-    for plan in mealPlans:
-        user= users_by_id.get(plan.user)
+    for planData in mealPlan_data:
+        user= users_by_id.get(planData.data["user_id"])
+        plan= mealPlans_id.get(planData.data["plan_id"])
+
+        if plan and user :
+            user.add_mealPlans(plan)
