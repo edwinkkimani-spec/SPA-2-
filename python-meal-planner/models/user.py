@@ -5,7 +5,7 @@ class User:
         self.email=email
         self.mealPlans=[]
 
-    def add_profile(self,profile):
+    def add_mealPlan(self,profile):
 
         if self.profile is not None:
             raise ValueError("User alrady has a profile.")
