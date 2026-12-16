@@ -1,15 +1,23 @@
-from models.recipe import Recipe
 
+from models.user import User
+from models.mealPlans import MealPlan
 
-recipe2 = Recipe(1, "Edwin", "35")
+# Create a user
+user1 = User(1, "Edwin", "edwin@example.com")
 
+# Create meal plans
+plan1 = MealPlan(101, "Monday Meal Plan")
+plan2 = MealPlan(102, "Tuesday Meal Plan")
+plan3 = MealPlan(103, "Friday Meal Plan")
 
-print(recipe2.preparation_timeline)
+# Connect meal plans to the user
+user1.add_mealPlans(plan1)
+user1.add_mealPlans(plan2)
+user1.add_mealPlans(plan3)
 
-recipe2.preparation=20
-print(recipe2.preparation_timeline)
+# Display meal plans
+for plan in user1.mealPlans:
+    print(plan.name)
 
-try:
-    recipe2._preparation_timeline=-20
-except ValueError as error:
-    print(error)
+# Check ownership
+print(plan1.user.username)
