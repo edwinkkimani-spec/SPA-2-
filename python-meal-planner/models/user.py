@@ -1,8 +1,9 @@
 class User:
-    def __init__(self,user_id,username,email):
+    def __init__(self,user_id,username,email,account_type="Regular"):
         self.user_id =user_id
         self.username=username
         self.email=email
+        self.account_type=account_type
         self.mealPlans=[]
 
     def add_mealPlans(self,mealPlans):
@@ -17,7 +18,8 @@ class User:
           return  {
                  "user_id":self.user_id,
                  "username":self.username,
-                 "email":self.email
+                 "email":self.email,
+                 "account_type": self.account_type
 
             }
     def get_mealPlans(self):
@@ -28,8 +30,18 @@ class User:
         
     @classmethod
     def from_dict(cls,data):
-            return cls(
-                data["user_id"],
-               data["username"],
-               data["email"]
-            )
+            account_type=data.get("account_type","Regular")
+            if account_type == "Premium":
+                 return Premium(
+                      data["user_id"],
+                      data["username"],
+                      data["email"]
+                 )
+
+            return Regular(
+                     data["user_id"],
+                     data["username"],
+                     data["email"]  
+                 )
+from models.premium import Premium
+from models.regular import Regular
