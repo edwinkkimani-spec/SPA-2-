@@ -1,7 +1,8 @@
 from services.json_manager import loadData, saveData
 from services.relationship_manager import retoreRelationship
 from cli.menu import display,user_Choice
-
+from models.premium import Premium
+from models.regular import Regular
 from models.user import User
 from models.mealPlans import MealPlan
 from models.recipe import Recipe
@@ -46,15 +47,37 @@ for plan in MealPlans:
     print(plan.name)
     for recipe in plan.recipes:
         print(" -", recipe.name)
-saveAll(users,MealPlans,recipes)
 
-print("Data loaded, relationships restored and saved successfully!")
+def account(): 
+    username=input("Enter your username")
+    email=input("Enter your email")
+
+    print("1.Regular Access")
+    print("2.Premium Access")
+
+    choices=input("Choose account type")
+    user_id = max([user.user_id for user in users], default=0) + 1
+
+    if choices == "1":
+       user=Regular(user_id,username,email)
+
+    elif choices == "2":
+        user=Premium(user_id,username,email)
+    else:
+       print("Invalid account choice.")
+       return
+
+    users.append(user)
+    saveAll(users,MealPlans,recipes)
+    print("Data loaded, relationships restored and saved successfully!")
+    print(f"Account created successfully for {username}")
+
+
 while True:
     display()
     choice=user_Choice()
     if choice == "1":
-
-      print("Create Account selected")
+       account()
     elif choice == "2":
       print("View My Meal plans selcted")
 
