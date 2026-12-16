@@ -1,19 +1,19 @@
+from models.recipe import Recipe
 
+# Create a Recipe object
+recipe = Recipe(1, 25, "Chicken Salad")
 
-from services.json_manager import loadData, saveData
+# Convert the object into a dictionary
+recipe_data = recipe.to_dict()
+print("Dictionary:", recipe_data)
 
-# Load existing data
-data = loadData()
+# Reconstruct the object
+new_recipe = Recipe.from_dict(recipe_data)
 
-# Add a new user
-data["users"].append({
-    "user_id": 1,
-    "username": "Edwin",
-    "email": "edwin@example.com"
-})
+print("Recipe name:", new_recipe.name)
+print("Preparation time:", new_recipe.preparation_timeline)
 
-# Save updated data
-saveData(data)
-
-# Display saved data
-print(data)
+try:
+    recipe.preparation_timeline = -10
+except ValueError as error:
+    print(error)

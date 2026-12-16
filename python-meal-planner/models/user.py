@@ -13,19 +13,19 @@ class User:
         self.mealPlans.append(mealPlans)
         mealPlans.user=self
 
-        def to_dict(self):
+    def to_dict(self):
           return  {
-                 "User ID":{self.user_id},
-                 "Username":{self.username},
-                 "Email":{self.email}
+                 "User_id":self.user_id,
+                 "Username":self.username,
+                 "email":self.email
 
             }
 
 
 
         
-        @classmethod
-        def from_dicts(cls,data):
+    @classmethod
+    def from_dict(cls,data):
             return cls(
                 data["user_id"],
                data["username"],

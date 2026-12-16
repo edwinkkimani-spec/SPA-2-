@@ -4,13 +4,34 @@ class Recipe:
         self._preparation_timeline=preparation_timeline
         self.name=name
 
-        @property
-        def prepartion_timeline(self):
+    @property
+    def preparation_timeline(self):
             return self._preparation_timeline
 
-        @preparation_timeline.setter
-        def preparation_timeline(self,value):
+    @preparation_timeline.setter
+    def preparation_timeline(self,value):
             if value<=0:
-                return ValueError("Preparation is to be greater than zero")
+                raise ValueError("Preparation is to be greater than zero")
 
-            self.preparation_timeline=value
+            self._preparation_timeline=value
+
+    def to_dict(self):
+        return  {
+             "recipe_id":self.recipe_id,
+             "name":self.name,
+             "preparation_timeline":self._preparation_timeline
+        
+             }
+        
+        
+        
+                
+    @classmethod
+    def from_dict(cls,data):
+        return cls(
+            data["recipe_id"],
+            
+            data["preparation_timeline"],
+
+            data["name"]
+             )
