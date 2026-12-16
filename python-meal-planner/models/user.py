@@ -3,7 +3,7 @@ class User:
         self.user_id =user_id
         self.username=username
         self.email=email
-        self.profile=None
+        self.mealPlans=[]
 
     def add_profile(self,profile):
 

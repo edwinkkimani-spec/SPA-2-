@@ -8,7 +8,7 @@ class Recipe:
         def prepartion_timeline(self):
             return self._preparation_timeline
 
-        @preparation_timeline.settler
+        @preparation_timeline.setter
         def preparation_timeline(self,value):
             if value<=0:
                 return ValueError("Preparation is to be greater than zero")
