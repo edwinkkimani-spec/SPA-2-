@@ -8,15 +8,15 @@ class User:
     def add_mealPlans(self,mealPlans):
 
         if mealPlans.user is not None:
-            raise ValueError("User alrady has a profile.")
+            raise ValueError("The meal plan belongs to a user")
         
         self.mealPlans.append(mealPlans)
         mealPlans.user=self
 
     def to_dict(self):
           return  {
-                 "User_id":self.user_id,
-                 "Username":self.username,
+                 "user_id":self.user_id,
+                 "username":self.username,
                  "email":self.email
 
             }
