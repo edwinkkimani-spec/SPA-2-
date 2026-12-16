@@ -49,9 +49,15 @@ for plan in MealPlans:
         print(" -", recipe.name)
 
 def account(): 
-    username=input("Enter your username")
-    email=input("Enter your email")
 
+    username=input("Enter your username").strip()
+    email=input("Enter your email").strip()
+
+      
+    for user in users:
+          if user.email.strip().lower() == email.lower():
+            print("An account with this email already exists.")
+            return
     print("1.Regular Access")
     print("2.Premium Access")
 
@@ -72,17 +78,27 @@ def account():
     print("Data loaded, relationships restored and saved successfully!")
     print(f"Account created successfully for {username}")
 
-
+def logged():
+    email=input("Enter your email: ").strip()
+    for user in users:
+              if user.email.lower() == email.lower():
+                print(f"Welcome,{user.username}!")
+                return user
+    print("Account not found")
+    return None
+current_user = None
 while True:
     display()
     choice=user_Choice()
     if choice == "1":
        account()
     elif choice == "2":
-      print("View My Meal plans selcted")
-
+           current_user=logged()
     elif choice == "3":
-      print("Create Meal plan selected")
+              if current_user is None:
+               print("Please Login first")
+              else:
+                  print(Meal)
 
     elif choice == "4":
       print("View Recipes Selected")

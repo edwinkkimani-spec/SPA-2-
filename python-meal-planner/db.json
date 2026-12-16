@@ -5,6 +5,54 @@
             "username": "Edwin",
             "email": "edwin@example.com",
             "account_type": "Regular"
+        },
+        {
+            "user_id": 2,
+            "username": "Edwin",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 3,
+            "username": "Bill",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 4,
+            "username": "Edwin",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 5,
+            "username": "eEdwin",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 6,
+            "username": "Edwin",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 7,
+            "username": "Edwin",
+            "email": "emmanuelkk@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 8,
+            "username": "edwin",
+            "email": "kkimani@gmail.com",
+            "account_type": "Regular"
+        },
+        {
+            "user_id": 9,
+            "username": "Bill",
+            "email": "bill@gmail.com",
+            "account_type": "Regular"
         }
     ],
     "mealPlans": [

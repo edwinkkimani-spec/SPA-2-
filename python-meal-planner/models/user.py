@@ -30,18 +30,19 @@ class User:
         
     @classmethod
     def from_dict(cls,data):
-            account_type=data.get("account_type","Regular")
-            if account_type == "Premium":
+        from models.premium import Premium
+        from models.regular import Regular
+        account_type=data.get("account_type","Regular")
+        if account_type == "Premium":
                  return Premium(
                       data["user_id"],
                       data["username"],
                       data["email"]
                  )
 
-            return Regular(
+        return Regular(
                      data["user_id"],
                      data["username"],
                      data["email"]  
                  )
-from models.premium import Premium
-from models.regular import Regular
+
