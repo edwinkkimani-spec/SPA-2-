@@ -6,3 +6,5 @@ class Premium(User):
 
    def level(self):
       return "Vip"
+   def add_mealPlans(self, mealPlans):
+      super().add_mealPlans(mealPlans)

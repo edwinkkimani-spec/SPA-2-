@@ -3,9 +3,12 @@ class MealPlan:
         self.name=name
         self.plan_id=plan_id
         self.user=None
-        self.recipes =[]
-
-
+        self.recipes=[]
+      
+    def addRecipe(self,recipe):
+          if recipe in self.recipes:
+            raise ValueError("This recipe is already in the meal plan.")
+          self.recipes.append(recipe)
     def to_dict(self):
           return  {
              "plan_id":self.plan_id,

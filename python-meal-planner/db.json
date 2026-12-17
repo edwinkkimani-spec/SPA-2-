@@ -53,6 +53,12 @@
             "username": "Bill",
             "email": "bill@gmail.com",
             "account_type": "Regular"
+        },
+        {
+            "user_id": 10,
+            "username": "Kinajui",
+            "email": "mjoma@gmail.com",
+            "account_type": "Premium"
         }
     ],
     "mealPlans": [
@@ -72,6 +78,20 @@
             "recipe_ids": [
                 202
             ]
+        },
+        {
+            "plan_id": 103,
+            "name": "Wednesday mealPlan",
+            "user_id": 1,
+            "recipe_ids": [
+                201
+            ]
+        },
+        {
+            "plan_id": 104,
+            "name": "Thursday meal plan",
+            "user_id": 2,
+            "recipe_ids": []
         }
     ],
     "recipes": [
